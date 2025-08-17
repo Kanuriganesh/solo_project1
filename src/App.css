@@ -1,0 +1,192 @@
+body {
+  background-color: #23252C;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;       /* center vertically */
+  min-height: 100vh;         /* full height */
+  margin: 0;
+  font-family: 'Inter', sans-serif; /* clean font */
+}
+
+.MainContainer {
+  background-color: #1A1B21;
+  width: 350px;              /* fixed clean width */
+  border-radius: 10px;
+  overflow: hidden;          /* makes image corners rounded */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);  /* card shadow */
+  text-align: center;        /* center text */
+}
+
+
+
+.profileStyling{
+  width: 100%; 
+ 
+  
+} 
+header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} 
+header > h1,p,button{
+  margin: 4px;
+} 
+header>h1{
+   font-family: 'Inter', sans-serif; 
+   color: #FFFFFF; 
+   font-weight: bold;
+   font-size: 25px;
+} 
+header > p{
+    font-family: 'Inter', sans-serif;  
+    color:#F3BF99; 
+    font-size: 12px; 
+
+} 
+.websiteURL{
+   font-family: 'Inter', sans-serif;  
+    color:#F5F5F5; 
+    font-size: 10px; 
+}  
+
+.mailCSS {
+  background-color: #ffffff;
+  border: 1px solid #ddd;       /* light border */
+  border-radius: 6px;           /* smoother corners */
+  padding: 8px 12px;            /* vertical + horizontal padding */
+  
+  display: inline-flex;         /* icon + text inline */
+  align-items: center;          /* vertically center */
+  gap: 8px;                     /* spacing between icon and text */
+
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;              /* pointer on hover */
+  transition: all 0.2s ease;    /* smooth hover effect */
+}
+
+.mailCSS:hover {
+  background-color: #f3f3f3;    /* subtle hover */
+  border-color: #bbb;
+}
+  
+
+.linkedCSS{
+  background-color: #5093E2;
+  border: 0px solid #ddd;       /* light border */
+  border-radius: 6px;           /* smoother corners */
+  padding: 8px 12px;            /* vertical + horizontal padding */
+  
+  display: inline-flex;         /* icon + text inline */
+  align-items: center;          /* vertically center */
+  gap: 8px;                     /* spacing between icon and text */
+
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #FFFFFF;
+  cursor: pointer;              /* pointer on hover */
+  transition: all 0.2s ease;    /* smooth hover effect */
+}
+.linkedCSS:hover {
+  background-color: #000000;    /* subtle hover */
+  color: white;
+}
+
+.descriptionContainer {
+  color: #ffffff !important; 
+  width: 100%; 
+  padding: 10px 20px;   /* space inside instead of margins */
+  box-sizing: border-box; /* makes padding count inside width */
+  word-wrap: break-word;  /* prevents overflow */
+}
+
+.descriptionConatiner > p{ 
+  margin: 1px;
+   font-family: 'Inter';
+   line-height: 150%;
+   font-size: 10.2px;  
+   color: #FFFFFF; 
+  
+} 
+
+.mainDescriptionContainer{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+
+footer {  
+  margin-top: 10px;
+  background-color: #161619;
+  padding: 16px 0;               /* vertical spacing */
+  display: flex;
+  justify-content: center;       /* center icons horizontally */
+  align-items: center;
+  gap: 20px;                     /* spacing between icons */
+}
+
+footer img {
+  width: 28px;                   /* consistent size for all icons */
+  height: 28px;
+  cursor: pointer;               /* clickable cursor */
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+footer img:hover {
+  transform: scale(1.1);         /* slight zoom effect */
+  opacity: 0.8;                  /* dim on hover */
+}
+
+.descriptionContainer {
+  color: #ffffff;
+  background-color: #1A1B21; /* same as card bg */
+  width: 100%;
+  text-align: left;  /* aligns like your screenshot */
+  padding: 10px 20px;
+}
+
+/* Heading (About, Interests etc.) */
+.descriptionContainer h1 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #F5F5F5;
+}
+
+/* Paragraph */
+.descriptionContainer p {
+  font-size: 13px;
+  line-height: 1.4;
+  color: #DCDCDC;
+  margin: 0;
+}
+
+
+
+.mainDescriptionContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   /* centers the whole block */
+  color: #ffffff;
+  padding: 20px;
+}
+
+.descriptionContainer {
+  max-width: 600px;      /* keeps text in readable width */
+  margin-bottom: 30px;   /* space between sections */
+  text-align: left;      /* makes reading easier */
+}
+
+.descriptionContainer h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.descriptionContainer p {
+  font-size: 16px;
+  line-height: 1.6;      /* better readability */
+}
